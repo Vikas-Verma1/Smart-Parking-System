@@ -1,0 +1,24 @@
+# Ignore Environment Variables (CRITICAL FOR SECURITY)
+.env
+
+# Ignore Virtual Environment
+venv/
+env/
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
+
+# Ignore temporary files and generated invoices
+temp_*
+invoices/
+
+# Ignore Databases
+*.db
+*.xlsx
+
+# Ignore heavy video files
+*.mp4
+
+# 👇 NEW: Allow the specific sample video to be uploaded to GitHub 👇
+!temp_samplek.mp4
